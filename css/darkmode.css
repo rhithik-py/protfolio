@@ -1,0 +1,228 @@
+/*======================================
+        DARK MODE
+======================================*/
+
+body{
+
+    transition:.4s ease;
+
+}
+
+body.dark-mode{
+
+    background:#0F1115;
+
+    color:#F2F2F2;
+
+}
+
+
+/*======================================
+Navbar
+======================================*/
+
+body.dark-mode .custom-navbar{
+
+    background:rgba(24,25,28,.8);
+
+    border-color:#30333a;
+
+}
+
+
+body.dark-mode .navbar-brand{
+
+    color:white;
+
+}
+
+
+body.dark-mode .nav-link{
+
+    color:#d9d9d9;
+
+}
+
+
+body.dark-mode .nav-link:hover{
+
+    color:#C6A76B;
+
+}
+
+
+/*======================================
+Cards
+======================================*/
+
+body.dark-mode .glass,
+
+body.dark-mode .floating-card,
+
+body.dark-mode .stats-card,
+
+body.dark-mode .skill-card,
+
+body.dark-mode .project-card,
+
+body.dark-mode .info-box{
+
+    background:#181A1F;
+
+    color:white;
+
+    border:1px solid #2C3038;
+
+}
+
+
+/*======================================
+Buttons
+======================================*/
+
+body.dark-mode .btn-outline-dark{
+
+    color:white;
+
+    border-color:white;
+
+}
+
+
+body.dark-mode .btn-outline-dark:hover{
+
+    background:white;
+
+    color:#111;
+
+}
+
+
+/*======================================
+Footer
+======================================*/
+
+body.dark-mode footer{
+
+    background:#111316;
+
+    border-top:1px solid #2d3037;
+
+    color:#999;
+
+}
+
+
+/*======================================
+Text
+======================================*/
+
+body.dark-mode p,
+
+body.dark-mode small{
+
+    color:#b5b5b5;
+
+}
+
+
+body.dark-mode .hero-title,
+
+body.dark-mode h1,
+
+body.dark-mode h2,
+
+body.dark-mode h3,
+
+body.dark-mode h4,
+
+body.dark-mode h5{
+
+    color:white;
+
+}
+
+
+/*======================================
+Background Glow
+======================================*/
+
+body.dark-mode .hero::before{
+
+    opacity:.25;
+
+}
+
+
+body.dark-mode .hero::after{
+
+    opacity:.08;
+
+}
+
+
+/*======================================
+Theme Button
+======================================*/
+
+body.dark-mode .theme-btn{
+
+    background:#222;
+
+    color:white;
+
+}
+
+
+/*======================================
+Scrollbar
+======================================*/
+
+body.dark-mode::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+
+body.dark-mode::-webkit-scrollbar-thumb{
+
+    background:#C6A76B;
+
+}
+
+/*======================================
+        Loader Dark Mode
+======================================*/
+
+body.dark-mode #loader{
+
+    background:#0F1115;
+
+}
+
+body.dark-mode .loader-content h2{
+
+    color:white;
+
+}
+
+body.dark-mode .loader-content p{
+
+    color:#b5b5b5;
+
+}
+
+body.dark-mode .service-card{
+
+background:#181A1F;
+
+border:1px solid #2c3038;
+
+}
+
+body.dark-mode .service-card p{
+
+color:#bbb;
+
+}

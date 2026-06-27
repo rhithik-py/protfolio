@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bytefolio | Rhithik</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+                PAGE LOADER
+====================================== -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-circle"></div>
+
+        <h2>Bytefolio</h2>
+
+        <p>Loading Portfolio...</p>
+
+    </div>
+
+</div>
+
+
+    <!-- ========================= -->
+    <!-- Navbar -->
+    <!-- ========================= -->
+
+    <nav class="navbar navbar-expand-lg custom-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-code-slash"></i>
+                Bytefolio
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Tools</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <a href="#" class="btn download-btn">
+
+                        Download CV
+
+                        <i class="bi bi-download ms-2"></i>
+
+                    </a>
+
+                    <button id="theme-toggle" class="theme-btn">
+
+                        <i class="bi bi-sun"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ========================= -->
+    <!-- Hero -->
+    <!-- ========================= -->
+
+    <section id="home" class="hero">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- LEFT -->
+
+                <div class="col-lg-6 hero-content">
+
+                    <div class="hello-badge">
+
+                        👋 Hello, I'm
+
+                    </div>
+
+                    <h1 class="hero-title">
+
+                        Rhithik
+
+                    </h1>
+
+                    <h2 class="hero-subtitle">
+
+                        Full Stack
+
+                        <span id="typing"></span>
+
+                    </h2>
+
+                    <p class="hero-text">
+
+                        I build modern, responsive and user-friendly web applications that solve real-world problems.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#" class="btn btn-dark btn-lg">
+
+                            View My Work
+
+                        </a>
+
+                        <a href="contact.html" class="btn btn-outline-dark btn-lg">
+
+                            Contact Me
+
+                        </a>
+
+                    </div>
+
+                    <div class="social-links">
+
+                        <span>Let's Connect</span>
+
+                        <a href="https://github.com/rhithik-py"><i class="bi bi-github"></i></a>
+
+                        <a href="https://www.linkedin.com/in/rhithik-c-169410398/"><i class="bi bi-linkedin"></i></a>
+
+                        <a href="https://www.instagram.com/rhithi.kkk/"><i class="bi bi-instagram"></i></a>
+
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT -->
+
+                <div class="col-lg-6">
+
+                    <div class="hero-image">
+
+                        <div class="orbit-ring"></div>
+                        <!-- edited in part 2 css -->
+                        <div class="circle-small circle-top"></div>
+                        <div class="circle-small circle-bottom"></div>
+
+                        <img src="images/profile.png" class="img-fluid" alt="Profile">
+
+                        <!-- Floating Card -->
+
+                        <div class="floating-card card1">
+
+                            <i class="bi bi-code-slash"></i>
+
+                            <div>
+
+                                <h6>Clean Code</h6>
+
+                                <small>Scalable & Efficient</small>
+
+                            </div>
+
+                        </div>
+
+                        <div class="floating-card card2">
+
+                            <i class="bi bi-rocket"></i>
+
+                            <div>
+
+                                <h6>Fast Performance</h6>
+
+                                <small>Optimized Solutions</small>
+
+                            </div>
+
+                        </div>
+
+                        <div class="floating-card card3">
+
+                            <i class="bi bi-palette"></i>
+
+                            <div>
+
+                                <h6>Modern Design</h6>
+
+                                <small>Beautiful UI</small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Statistics -->
+
+            <div class="stats-card">
+
+                <div class="row text-center">
+
+                    <div class="col-md-3">
+
+                        <i class="bi bi-briefcase"></i>
+
+                        <h2>10+</h2>
+
+                        <p>Projects</p>
+
+                    </div>
+
+                    <div class="col-md-3">
+
+                        <i class="bi bi-people"></i>
+
+                        <h2>5+</h2>
+
+                        <p>Clients</p>
+
+                    </div>
+
+                    <div class="col-md-3">
+
+                        <i class="bi bi-code-square"></i>
+
+                        <h2>2+</h2>
+
+                        <p>Years Experience</p>
+
+                    </div>
+
+                    <div class="col-md-3">
+
+                        <i class="bi bi-trophy"></i>
+
+                        <h2>10+</h2>
+
+                        <p>Technologies</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- =====================================
+                ABOUT
+====================================== -->
+
+<section id="about" class="about">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>About Me</span>
+
+            <h2>Passionate Developer Creating Digital Experiences</h2>
+
+            <p>
+                I enjoy transforming ideas into elegant, responsive and high-performance web applications.
+            </p>
+
+        </div>
+
+        <div class="row align-items-center">
+
+            <!-- Image -->
+
+            <div class="col-lg-5"
+                 data-aos="fade-right">
+
+                <div class="about-image">
+
+                    <img src="images/profile.png"
+                        class="img-fluid"
+                        alt="Rhithik">
+
+                </div>
+
+            </div>
+
+            <!-- Content -->
+
+           <div class="col-lg-7"
+                 data-aos="fade-left">
+
+                <div class="about-content">
+
+                    <h3>Hi, I'm Rhithik 👋</h3>
+
+                    <p>
+
+                        I'm a Computer Science student and Full Stack Developer
+                        passionate about building beautiful, scalable web
+                        applications using modern technologies.
+
+                    </p>
+
+                    <p>
+
+                        My goal is to combine elegant design with powerful
+                        functionality to deliver exceptional user experiences.
+
+                    </p>
+
+                    <div class="about-info">
+
+                        <div class="info-box">
+
+                            <h5>Name</h5>
+
+                            <p>Rhithik</p>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <h5>Email</h5>
+
+                            <p>your@email.com</p>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <h5>Location</h5>
+
+                            <p>Kerala, India</p>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <h5>Experience</h5>
+
+                            <p>Full Stack Development</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="mt-5">
+
+                        <a href="#" class="btn btn-dark btn-lg">
+
+                            Download Resume
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+                SERVICES
+====================================== -->
+
+<section id="services" class="services">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>What I Do</span>
+
+            <h2>Services I Provide</h2>
+
+            <p>
+                I design and develop fast, scalable and modern digital products.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="bi bi-window"></i>
+
+                    </div>
+
+                    <h4>Web Development</h4>
+
+                    <p>
+
+                        Modern responsive websites using
+                        HTML, CSS, Bootstrap and JavaScript.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="bi bi-phone"></i>
+
+                    </div>
+
+                    <h4>Responsive Design</h4>
+
+                    <p>
+
+                        Beautiful layouts that work perfectly
+                        on desktop, tablet and mobile.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="bi bi-server"></i>
+
+                    </div>
+
+                    <h4>Backend Development</h4>
+
+                    <p>
+
+                        REST APIs using Python,
+                        FastAPI and SQL databases.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =====================================
+                SKILLS
+====================================== -->
+
+<section id="skills" class="skills">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>My Skills</span>
+
+            <h2>Technologies I Work With</h2>
+
+            <p>
+                I enjoy learning new technologies and building fast,
+                scalable and responsive applications.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Skill 1 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/html.png" alt="HTML">
+
+                    <h5>HTML5</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="95%">
+                        </div>
+
+                    </div>
+
+                    <span>95%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Skill 2 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/css.png" alt="CSS">
+
+                    <h5>CSS3</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="90%">
+                        </div>
+
+                    </div>
+
+                    <span>90%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Skill 3 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/javascript.png" alt="JavaScript">
+
+                    <h5>JavaScript</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="85%">
+                        </div>
+
+                    </div>
+
+                    <span>85%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Skill 4 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/bootstrap.png" alt="Bootstrap">
+
+                    <h5>Bootstrap</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="95%">
+                        </div>
+
+                    </div>
+
+                    <span>95%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Skill 5 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/react.png" alt="React">
+
+                    <h5>React</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="80%">
+                        </div>
+
+                    </div>
+
+                    <span>80%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Skill 6 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/python.png" alt="Python">
+
+                    <h5>Python</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="88%">
+                        </div>
+
+                    </div>
+
+                    <span>88%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Skill 7 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/fastapi.png" alt="FastAPI">
+
+                    <h5>FastAPI</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="80%">
+                        </div>
+
+                    </div>
+
+                    <span>80%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Skill 8 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <img src="images/github.png" alt="GitHub">
+
+                    <h5>Git & GitHub</h5>
+
+                    <div class="progress">
+
+                        <div class="progress-bar skill-progress"
+                             data-width="90%">
+                        </div>
+
+                    </div>
+
+                    <span>90%</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+                PROJECTS
+====================================== -->
+
+<section id="projects" class="projects">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Portfolio</span>
+
+            <h2>Featured Projects</h2>
+
+            <p>
+                Some of my recent work built with modern technologies.
+            </p>
+
+        </div>
+
+        <!-- Filter Buttons -->
+
+        <div class="project-filter text-center mb-5">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="web">
+                Web
+            </button>
+
+            <button class="filter-btn" data-filter="python">
+                Python
+            </button>
+
+            <button class="filter-btn" data-filter="ui">
+                UI/UX
+            </button>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Project 1 -->
+
+            <div class="col-lg-4 col-md-6 project-item web">
+
+                <div class="project-card">
+
+                    <img src="images/project1.jpg"
+                        alt="Project">
+
+                    <div class="project-content">
+
+                        <h4>Portfolio Website</h4>
+
+                        <p>
+                            Personal portfolio built using Bootstrap and JavaScript.
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Bootstrap</span>
+
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="#" class="btn btn-dark">
+                                Live Demo
+                            </a>
+
+                            <a href="#" class="btn btn-outline-dark">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 2 -->
+
+            <div class="col-lg-4 col-md-6 project-item python">
+
+                <div class="project-card">
+
+                    <img src="images/project2.jpg"
+                        alt="Project">
+
+                    <div class="project-content">
+
+                        <h4>FastAPI Backend</h4>
+
+                        <p>
+
+                            REST API with JWT authentication.
+
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>Python</span>
+                            <span>FastAPI</span>
+
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="#" class="btn btn-dark">
+                                Live Demo
+                            </a>
+
+                            <a href="#" class="btn btn-outline-dark">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 3 -->
+
+            <div class="col-lg-4 col-md-6 project-item ui">
+
+                <div class="project-card">
+
+                    <img src="images/project3.jpg"
+                        alt="Project">
+
+                    <div class="project-content">
+
+                        <h4>Modern Dashboard</h4>
+
+                        <p>
+
+                            Responsive admin dashboard interface.
+
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>Bootstrap</span>
+                            <span>UI</span>
+
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="#" class="btn btn-dark">
+                                Live Demo
+                            </a>
+
+                            <a href="#" class="btn btn-outline-dark">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+            EXPERIENCE
+====================================== -->
+
+<section id="experience" class="experience">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Journey</span>
+
+            <h2>Experience & Education</h2>
+
+            <p>
+                My learning journey and professional growth.
+            </p>
+
+        </div>
+
+        <div class="timeline">
+
+            <!-- Timeline Item -->
+
+            <div class="timeline-item left"
+                data-aos="fade-right">
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        2024 - Present
+                    </span>
+
+                    <h4>B.Sc Computer Science</h4>
+
+                    <h6>University</h6>
+
+                    <p>
+
+                        Studying Full Stack Development,
+                        Programming, DBMS,
+                        Networking and Software Engineering.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Timeline Item -->
+
+            <div class="timeline-item right"
+                 data-aos="fade-left">
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        2025
+                    </span>
+
+                    <h4>Frontend Development</h4>
+
+                    <p>
+
+                        Built responsive websites using
+                        HTML, CSS, Bootstrap and JavaScript.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Timeline Item -->
+
+            <div class="timeline-item left">
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        2026
+                    </span>
+
+                    <h4>Python & FastAPI</h4>
+
+                    <p>
+
+                        Started backend development with
+                        FastAPI and REST APIs.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Timeline Item -->
+
+            <div class="timeline-item right">
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        Future Goal
+                    </span>
+
+                    <h4>Full Stack Engineer</h4>
+
+                    <p>
+
+                        Working toward becoming an expert
+                        Full Stack Developer.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    <!-- ========================= -->
+    <!-- Contact Preview -->
+    <!-- ========================= -->
+
+<!-- =====================================
+                CONTACT
+====================================== -->
+
+<section id="contact" class="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Contact</span>
+
+            <h2>Let's Build Something Amazing</h2>
+
+            <p>
+                Have a project idea or just want to say hello? Feel free to contact me.
+            </p>
+
+        </div>
+
+        <div class="row g-5">
+
+            <!-- Contact Information -->
+
+            <div class="col-lg-5">
+
+                <div class="contact-info">
+
+                    <div class="contact-card">
+
+                        <i class="bi bi-geo-alt-fill"></i>
+
+                        <div>
+
+                            <h5>Location</h5>
+
+                            <p>Kerala, India</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="bi bi-envelope-fill"></i>
+
+                        <div>
+
+                            <h5>Email</h5>
+
+                            <p>rhithikc@gmail.com</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="bi bi-telephone-fill"></i>
+
+                        <div>
+
+                            <h5>Phone</h5>
+
+                            <p>+91 7907614861</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="bi bi-globe2"></i>
+
+                        <div>
+
+                            <h5>Website</h5>
+
+                            <p>www.bytefolio.dev</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="social-contact">
+
+                        <a href="#"><i class="bi bi-github"></i></a>
+
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+
+            <div class="col-lg-7">
+
+                <form id="contactForm">
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-4">
+
+                            <input
+                                type="text"
+                                id="name"
+                                class="form-control"
+                                placeholder="Rhithik">
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <input
+                                type="email"
+                                id="email"
+                                class="form-control"
+                                placeholder="rhithikc@gmail.com">
+
+                        </div>
+
+                    </div>
+
+                    <div class="mb-4">
+
+                        <input
+                            type="text"
+                            id="subject"
+                            class="form-control"
+                            placeholder="Subject">
+
+                    </div>
+
+                    <div class="mb-4">
+
+                        <textarea
+                            id="message"
+                            rows="6"
+                            class="form-control"
+                            placeholder="Write your message..."></textarea>
+
+                    </div>
+
+                    <button class="btn btn-dark btn-lg">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Footer -->
+
+    <footer class="text-center py-4">
+
+        © 2026 Bytefolio. All Rights Reserved.
+
+    </footer>
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+
+</html>
